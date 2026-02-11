@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="timer-container">
+    <h1 class="title">Pomodoro</h1>
+    <p class="subtitle">Focus for 25 minutes</p>
+    
+    <div class="timer-display">
+      <span class="minutes" id="minutes">1</span>
+      <span class="separator">:</span>
+      <span class="seconds" id="seconds">00</span>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-primary" id="startBtn" aria-label="Start timer">Start</button>
+      <button class="btn btn-secondary" id="resetBtn" aria-label="Reset timer">Reset</button>
+    </div>
+
+    <div class="progress-ring" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <circle class="progress-bg" cx="60" cy="60" r="54" />
+        <circle class="progress-fill" id="progressFill" cx="60" cy="60" r="54" />
+      </svg>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
